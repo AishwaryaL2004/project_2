@@ -1,0 +1,130 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: #f3f3f3;
+    padding: 40px;
+}
+
+/* Main Recipe Card */
+.recipe-container {
+    width: 760px;
+    margin: auto;
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+/* EASY RECIPE BADGE */
+.badge {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+
+    background: linear-gradient(180deg, #ff8b87 0%, #ff6b6b 100%);
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.15);
+}
+
+/* Header */
+h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+/* Time - Servings - Rating Row */
+.meta {
+    display: flex;
+    gap: 20px;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e7e7e7;
+    margin: 20px 0;
+}
+
+/* Section Title */
+.section-title {
+    margin: 25px 0 15px;
+    font-size: 24px;
+    font-weight: 700;
+    border-left: 4px solid #e74c3c;
+    padding-left: 10px;
+}
+
+/* Ingredients */
+.ingredients {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.ingredients li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+    color: #444;
+    padding-left: 28px;
+    position: relative;
+}
+
+.ingredients li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Instructions */
+.instructions {
+    margin-left: 25px;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.7;
+}
+
+.instructions li {
+    margin: 12px 0;
+}
+
+/* Highlight Text */
+mark {
+    background: #ffe78a;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+/* Tip Box */
+.tip-box {
+    background: #e8f3ff;
+    padding: 15px 15px;
+    border-left: 4px solid #4a90e2;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #333;
+    border-radius: 6px;
+}
